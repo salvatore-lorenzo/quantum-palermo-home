@@ -13,25 +13,6 @@
 <section class="hero">
   <div class="wrap hero-inner">
     <h1>{{ .Title }}</h1>
-    {{- /* A qubit measured while you watch, drawn by js/hero-measure.js (not shown without JavaScript) */}}
-    <figure class="measure" aria-labelledby="measure-caption">
-      <div class="measure-plot">
-        <canvas aria-hidden="true"></canvas>
-        <span class="measure-ket ket-0" aria-hidden="true">|0⟩</span>
-        <span class="measure-ket ket-psi" aria-hidden="true">|ψ⟩</span>
-        <span class="measure-ket ket-1" aria-hidden="true">|1⟩</span>
-        <span class="measure-tally tally-0" aria-hidden="true"><b data-n0>0</b><span>in <span class="ket">|0⟩</span></span></span>
-        <span class="measure-tally tally-1" aria-hidden="true"><span>in <span class="ket">|1⟩</span></span><b data-n1>0</b></span>
-      </div>
-      <figcaption id="measure-caption">
-        <!-- 512 records of ⟨σ<sub>z</sub>⟩ for a qubit under continuous measurement, 
-        each prepared in <span class="nowrap">|ψ⟩ = √0.7 |0⟩ + √0.3 |1⟩</span> 
-        and simulated in your browser. Time runs left to right on a log scale, Γt = 0.001 to 40.-->
-        512 quantum trajectories. One qubit. Continuous measurement.
-        <span class="measure-result"><span data-live></span><button class="btn btn-sm btn-outline-light" type="button" data-again>Measure again</button></span>
-      </figcaption>
-      <p class="sr-only" aria-live="polite" data-announce></p>
-    </figure>
     <p class="lead">{{ .Params.lead }}</p>
     <div class="hero-actions">
       <a class="btn btn-light" href="{{ "research/" | relURL }}">Explore our research {{ partial "icon.html" "arrow-right" }}</a>
@@ -46,19 +27,25 @@
   </div>
 </section>
 
+{{- /* As on the previous site: the logo with the university and the contacts on the left; the text on the right,
+     with the group photo after its first paragraph */}}
+{{- $photo := "" }}
+{{- with resources.Get "images/group.jpeg" }}
+{{- $sm := .Resize "800x webp q72" }}{{ $lg := .Resize "1600x webp q70" }}
+{{- $photo = printf `<figure class="about-photo"><img src="%s" srcset="%s 800w, %s 1600w" sizes="(max-width: 900px) 100vw, 780px" width="%d" height="%d" alt="Members of the Quantum Theory Group on the steps of the physics building in Palermo" decoding="async"></figure>` $sm.RelPermalink $sm.RelPermalink $lg.RelPermalink $sm.Width $sm.Height }}
+{{- end }}
 <section class="section" aria-labelledby="about-title">
-  <div class="wrap">
-    <header class="section-header about-header">
-      <h2 id="about-title">Theory of quantum systems and processes, with an eye on experiments</h2>
-    </header>
-    <div class="about">
-      <figure class="about-photo">
-        {{- with resources.Get "images/group.jpeg" }}
-        {{- $sm := .Resize "640x webp q72" }}{{ $lg := .Resize "1280x webp q70" }}
-        <img src="{{ $sm.RelPermalink }}" srcset="{{ $sm.RelPermalink }} 640w, {{ $lg.RelPermalink }} 1280w" sizes="(max-width: 900px) 100vw, 560px" width="{{ $sm.Width }}" height="{{ $sm.Height }}" alt="Members of the Quantum Theory Group on the steps of the physics building in Palermo" decoding="async">
-        {{- end }}
-      </figure>
-      <div class="prose">{{ .Content }}</div>
+  <div class="wrap about">
+    <div class="about-card">
+      <div class="about-logo">{{ with resources.Get "images/logo-stacked.svg" }}{{ .Content | safeHTML }}{{ end }}</div>
+      <p class="about-org"><a href="{{ site.Params.universityURL }}">{{ site.Params.university }}</a></p>
+      <ul class="about-links">
+        <li><a class="icon-btn" href="mailto:{{ site.Params.email }}" aria-label="Write to {{ site.Params.email }}" title="{{ site.Params.email }}">{{ partial "icon.html" "mail" }}</a></li>
+      </ul>
+    </div>
+    <div class="about-text">
+      <h2 class="title-rule" id="about-title">Theory of quantum systems and processes, with an eye on experiments</h2>
+      <div class="prose">{{ replace .Content "</p>" (print "</p>\n" $photo) 1 | safeHTML }}</div>
     </div>
   </div>
 </section>
@@ -153,6 +140,4 @@
     </ul>
   </div>
 </section>
-{{- $measure := resources.Get "js/hero-measure.js" | js.Build (dict "minify" true) | fingerprint }}
-<script src="{{ $measure.RelPermalink }}" integrity="{{ $measure.Data.Integrity }}" defer></script>
 {{ end }}

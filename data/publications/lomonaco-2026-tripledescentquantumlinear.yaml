@@ -1,0 +1,45 @@
+title: Triple descent in quantum linear regression
+authors:
+  - Gabriele Lo Monaco
+  - Salvatore Lorenzo
+  - Alessandro Ferraro
+  - Mauro Paternostro
+  - G. Massimo Palma
+  - Luca Innocenti
+date: 2026-10-01
+type: preprint
+arxiv: "2611.00272"
+url: https://arxiv.org/abs/2611.00272
+research:
+  - qml
+abstract: >-
+  Quantum linear regression models, such as quantum extreme learning machines and quantum
+  fidelity kernels, are trained on features that can only be estimated from finitely many
+  measurement shots. Sampling noise is usually treated as a nuisance that more shots
+  suppress; we show instead that it can fundamentally reshape the instabilities of the
+  learning problem. As the number of measurement outcomes grows, the prediction error
+  displays a triple-descent profile, with two peaks of fundamentally different origins.
+  The first, classical, peak occurs when the measurement first becomes informationally
+  complete, is a direct analogue of double descent in classical linear regression, and is
+  caused by ill-conditioning of the measurement itself. This peak affects predictions only
+  through their variance, and is thus suppressed by increasing the number of shots at
+  inference. The second, quantum, peak occurs beyond informational completeness when the
+  number of outcomes matches the number of training states: shot noise populates
+  unphysical outcome combinations and the regression fits these pure-noise features with
+  large weights, corrupting the learned model itself. More training or test shots cannot
+  remove this quantum peak, which disappears only in the ideal limit of exact training
+  features. Using random-matrix theory, we derive the shape of both peaks analytically,
+  accounting also for ridge regularization. Our results show that treating quantum
+  features as exactly known overestimates classical instabilities while missing genuinely
+  quantum ones.
+bibtex: |-
+  @misc{lomonaco2026tripledescentquantumlinear,
+    title = {Triple descent in quantum linear regression},
+    author = {Gabriele Lo Monaco and Salvatore Lorenzo and Alessandro Ferraro and Mauro Paternostro and G. Massimo Palma and Luca Innocenti},
+    year = {2026},
+    month = {Oct},
+    eprint = {2611.00272},
+    archivePrefix = {arXiv},
+    primaryClass = {quant-ph},
+    url = {https://arxiv.org/abs/2611.00272},
+  }

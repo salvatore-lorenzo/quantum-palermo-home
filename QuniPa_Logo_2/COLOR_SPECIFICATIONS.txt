@@ -1,0 +1,41 @@
+QUNIPA – COLOUR SPECIFICATIONS (v2.0)
+
+ON LIGHT BACKGROUNDS
+Name            HEX      RGB          CMYK (FOGRA39 coated)   Gray (K)   Contrast on white
+QuniPa Sage     #6F756C  111 117 108  C55 M40 Y50 K25         K70        4.7:1
+QuniPa Ink      #2C2C2C  44 44 44     C75 M70 Y65 K65         K95        14.0:1
+
+ON DARK BACKGROUNDS
+Night (bg)      #161916  22 25 22
+Sage on dark    #A7ADA3  167 173 163  contrast on Night 7.7:1
+Paper (letters) #F2F3F0  242 243 240  contrast on Night 15.9:1
+
+GRAYSCALE FILES (screen): sage #737373, ink #2C2C2C
+GRAYSCALE ON DARK: sage #ABABAB, ink #F2F2F2
+BLACK / WHITE: #000000 / #FFFFFF (CMYK black = K100)
+
+CLASSIC PALETTE (variants classic / classic-on-dark: the colours of the first QuniPa logo, in the same roles)
+Role            On light                                       On dark (Night #161916)
+Sage role       Orange #D45500  212 85 0   C0 M75 Y95 K15      #FC793A  252 121 58   contrast on Night 6.7:1
+Ink role        Navy   #1D3A8C  29 58 140  C95 M80 Y0 K10      #9FBDFF  159 189 255  contrast on Night 9.5:1
+Contrast on white: orange 4.1:1 (graphic use; not for body text), navy 10.3:1.
+The on-dark colours keep the hue of the originals (OKLCH lightness 0.72 / 0.80, chroma reduced only to stay in sRGB);
+they also work on the website's dark background #0B1020.
+
+NOTES
+- Sage and Ink are exactly the colours of the supplied artwork. Everything else is derived (source/derive_colours.py):
+  dark-background and grayscale colours keep the supplied hue and change only OKLCH lightness.
+- CMYK derived with the FOGRA39 profile (relative colorimetric, black-point compensation), rounded to 5%.
+  Ink is a four-colour dark; for one-colour jobs use the black files (K100) or the grayscale CMYK files (K only).
+- The palette is close to neutral, so the grayscale files differ only slightly from full colour.
+- Proof before large runs. No Pantone equivalents are specified; match to a physical swatch book if needed.
+
+TYPEFACES
+Wordmark: lettering supplied as outlines (all six letters share one x-height and stroke weight). Never retype it.
+Descriptor / companion text: IBM Plex Sans (Regular, Medium, SemiBold), SIL OFL 1.1, github.com/IBM/plex. Fallback: Arial / Helvetica.
+Licence: source/fonts/OFL.txt.
+
+CLEAR SPACE: x on all sides, x = outer diameter of one large emblem node (= half the x-height of the wordmark;
+wordmark only: half the x-height of its letters).
+MINIMUM WIDTH (print / screen): horizontal 40 mm / 180 px; horizontal+descriptor 58 mm / 260 px; stacked 25 mm / 110 px;
+wordmark 18 mm / 80 px; full emblem 13 mm / 56 px; compact emblem 6 mm / 24 px; monogram 4 mm / 16 px.

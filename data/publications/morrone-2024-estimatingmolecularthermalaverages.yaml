@@ -1,0 +1,48 @@
+title: >-
+  Estimating Molecular Thermal Averages with the Quantum Equation of Motion and
+  Informationally Complete Measurements
+authors:
+  - Daniele Morrone
+  - N. Walter Talarico
+  - Marco Cattaneo
+  - Matteo A. C. Rossi
+date: 2024-08-01
+type: article
+journal: Entropy
+volume: "26"
+issue: "9"
+pages: "722"
+doi: 10.3390/e26090722
+arxiv: "2406.04475"
+url: http://dx.doi.org/10.3390/e26090722
+abstract: >-
+  By leveraging the Variational Quantum Eigensolver (VQE), the ``quantum equation of
+  motion" (qEOM) method established itself as a promising tool for quantum chemistry on
+  near term quantum computers, and has been used extensively to estimate molecular excited
+  states. Here, we explore a novel application of this method, employing it to compute
+  thermal averages of quantum systems, specifically molecules like ethylene and butadiene.
+  A drawback of qEOM is that it requires measuring the expectation values of a large
+  number of observables on the ground state of the system, and the number of necessary
+  measurements can become a bottleneck of the method. In this work we focus on
+  measurements through informationally complete positive operator-valued measures
+  (IC-POVMs) to achieve a reduction in the measurements overheads. We show with numerical
+  simulations that the qEOM combined with IC-POVM measurements ensures a satisfactory
+  accuracy in the reconstruction of the thermal state with a reasonable number of shots.
+bibtex: |-
+  @article{morrone2024estimatingmolecularthermalaverages,
+    title = {Estimating Molecular Thermal Averages with the Quantum Equation of Motion and Informationally Complete Measurements},
+    volume = {26},
+    ISSN = {1099-4300},
+    url = {http://dx.doi.org/10.3390/e26090722},
+    DOI = {10.3390/e26090722},
+    number = {9},
+    journal = {Entropy},
+    publisher = {MDPI AG},
+    author = {Morrone, Daniele and Talarico, N. Walter and Cattaneo, Marco and Rossi, Matteo A. C.},
+    year = {2024},
+    month = {Aug},
+    pages = {722},
+    eprint = {2406.04475},
+    archivePrefix = {arXiv},
+    primaryClass = {quant-ph}
+  }

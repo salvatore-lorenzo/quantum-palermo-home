@@ -1,0 +1,54 @@
+title: "Two transitions in complex eigenvalue statistics: Hermiticity and integrability breaking"
+authors:
+  - Gernot Akemann
+  - Federico Balducci
+  - Aurélia Chenu
+  - Patricia Päßler
+  - Federico Roccati
+  - Ruth Shir
+date: 2025-01-01
+type: article
+journal: Phys. Rev. Res.
+volume: "7"
+issue: "1"
+pages: "013098"
+doi: 10.1103/PhysRevResearch.7.013098
+arxiv: "2409.10625"
+url: https://link.aps.org/doi/10.1103/PhysRevResearch.7.013098
+research:
+  - wqed
+abstract: >-
+  Open quantum systems have complex energy eigenvalues which are expected to follow
+  non-Hermitian random matrix statistics when chaotic, or 2-dimensional (2d) Poisson
+  statistics when integrable. We investigate the spectral properties of a many-body
+  quantum spin chain, the Hermitian XXZ Heisenberg model with imaginary disorder. Its rich
+  complex eigenvalue statistics is found to separately break both Hermiticity and
+  integrability at different scales of the disorder strength. With no disorder, the system
+  is integrable and Hermitian, with spectral statistics corresponding to the 1d Poisson
+  point process. At very small disorder, we find a transition from 1d Poisson statistics
+  to an effective $D$-dimensional Poisson point process, showing Hermiticity breaking. At
+  intermediate disorder we find integrability breaking, as inferred from the statistics
+  matching that of non-Hermitian complex symmetric random matrices in class AI$^†$. For
+  large disorder, as the spins align, we recover the expected integrability (now in the
+  non-Hermitian setup), indicated by 2d Poisson statistics. These conclusions are based on
+  fitting the spin chain data of numerically generated nearest and next-to-nearest
+  neighbour spacing distributions to an effective 2d Coulomb gas description at inverse
+  temperature $β$. We confirm such an effective description of random matrices also
+  applies in class AI$^†$ and AII$^†$ up to next-to-nearest neighbour spacings.
+bibtex: |-
+  @article{PhysRevResearch.7.013098,
+   author = {Akemann, Gernot and Balducci, Federico and Chenu, Aurélia and Päßler, Patricia and Roccati, Federico and Shir, Ruth},
+   doi = {10.1103/PhysRevResearch.7.013098},
+   issue = {1},
+   journal = {Phys. Rev. Res.},
+   month = {Jan},
+   numpages = {14},
+   pages = {013098},
+   publisher = {American Physical Society},
+   title = {Two transitions in complex eigenvalue statistics: Hermiticity and integrability breaking},
+   url = {https://link.aps.org/doi/10.1103/PhysRevResearch.7.013098},
+   volume = {7},
+   year = {2025}
+  }
+legacy_urls:
+  - /publication/phys-rev-research-7-013098/

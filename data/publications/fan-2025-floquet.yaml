@@ -1,0 +1,51 @@
+title: Floquet optical selection rules in black phosphorus
+authors:
+  - Benshu Fan
+  - Umberto De Giovannini
+  - Hannes Hübener
+  - Shuyun Zhou
+  - Wenhui Duan
+  - Angel Rubio
+  - Peizhe Tang
+date: 2025-08-01
+type: article
+journal: Science Advances
+volume: "11"
+issue: "34"
+pages: eadw2744
+doi: 10.1126/sciadv.adw2744
+arxiv: "2501.15703"
+url: https://arxiv.org/abs/2501.15703
+research:
+  - mater
+abstract: >-
+  Optical selection rules endorsed by symmetry are crucial for understanding the optical
+  properties of quantum materials and the associated ultrafast spectral phenomena. Here,
+  we introduce momentum-resolved Floquet optical selection rules using group theory to
+  elucidate the pump-probe photoemission spectral distributions of monolayer black
+  phosphorus (BP), which are governed by the symmetries of both the material and the
+  lasers. Using time-dependent density functional theory (TDDFT), we further investigate
+  the dynamical evolution of Floquet(-Volkov) states in the photoemission spectra of
+  monolayer BP, revealing their spectral weights at specific momenta for each sideband.
+  These observations are comprehensively explained by the proposed Floquet optical
+  selection rules. Our framework not only clarifies experimental photoemission spectra but
+  also uncovers unexplored characteristics under different pump-probe configurations. Our
+  results are expected to deepen the understanding of light-induced ultrafast spectra in
+  BP and can be extended to other Floquet systems.
+bibtex: |-
+  @article{Fan2025Floquet,
+    author            = {Benshu Fan and Umberto De Giovannini and Hannes Hübener and Shuyun Zhou and Wenhui Duan and Angel Rubio and Peizhe Tang},
+    title             = {{Floquet optical selection rules in black phosphorus}},
+    journal           = {Science Advances},
+    volume            = {11},
+    number            = {34},
+    pages             = {eadw2744},
+    year              = {2025},
+    month             = {aug},
+    publisher         = {American Association for the Advancement of Science (AAAS)},
+    doi               = {10.1126/sciadv.adw2744},
+    eprint            = {2501.15703},
+    archiveprefix     = {arXiv},
+    primaryclass      = {cond-mat.mtrl-sci},
+    url               = {https://arxiv.org/abs/2501.15703},
+  }

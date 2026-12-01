@@ -1,0 +1,57 @@
+title: Circular dichroism in the photoelectron angular distribution of achiral molecules
+authors:
+  - Christian S. Kern
+  - Xiaosheng Yang
+  - Giovanni Zamborlini
+  - Simone Mearini
+  - Matteo Jugovac
+  - Vitaliy Feyer
+  - Umberto De Giovannini
+  - Angel Rubio
+  - Serguei Soubatch
+  - Michael G. Ramsey
+  - F. Stefan Tautz
+  - Peter Puschnig
+date: 2026-06-01
+type: article
+journal: Physical Review Research
+volume: "8"
+issue: "2"
+pages: "023275"
+doi: 10.1103/6bkb-4rm3
+arxiv: "2507.12113"
+url: https://arxiv.org/abs/2507.12113
+research:
+  - wqed
+  - mater
+abstract: >-
+  Circular dichroism in the angular distribution (CDAD) is the effect that the angular
+  intensity distribution of photoemitted electrons depends on the handedness of the
+  incident circularly polarized light. A CDAD may arise from intrinsic material properties
+  like chirality, spin-orbit interaction, or quantum-geometrical effects on the electronic
+  structure. In addition, CDAD has also been reported for achiral organic molecules at the
+  interface to metallic substrates. For this latter case, we investigate two prototypical
+  $π$-conjugated molecules, namely tetracene and pentacene, whose frontier orbitals have a
+  similar shape but exhibit distinctly different symmetries. By comparing experimental
+  CDAD momentum maps with simulations within time-dependent density functional theory, we
+  show how the final state of the photoelectron must be regarded as the source of the CDAD
+  in such otherwise achiral systems. We gain additional insight into the mechanism by
+  employing a simple scattering model for the final state, which allows us to decompose
+  the CDAD signal into partial wave contributions.
+bibtex: |-
+  @article{Kern2026Circular,
+    author            = {Christian S. Kern and Xiaosheng Yang and Giovanni Zamborlini and Simone Mearini and Matteo Jugovac and Vitaliy Feyer and Umberto De Giovannini and Angel Rubio and Serguei Soubatch and Michael G. Ramsey and F. Stefan Tautz and Peter Puschnig},
+    title             = {{Circular dichroism in the photoelectron angular distribution of achiral molecules}},
+    journal           = {Physical Review Research},
+    volume            = {8},
+    number            = {2},
+    pages             = {023275},
+    year              = {2026},
+    month             = {jun},
+    publisher         = {American Physical Society (APS)},
+    doi               = {10.1103/6bkb-4rm3},
+    eprint            = {2507.12113},
+    archiveprefix     = {arXiv},
+    primaryclass      = {cond-mat.mtrl-sci},
+    url               = {https://arxiv.org/abs/2507.12113},
+  }

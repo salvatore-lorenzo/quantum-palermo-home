@@ -1,0 +1,53 @@
+title: >-
+  Entanglement distribution through separable states via a zero-added-loss photon
+  multiplexing inspired protocol
+authors:
+  - Conall J. Campbell
+  - Adam G. Hawkins
+  - Giorgio Zicari
+  - Mauro Paternostro
+  - Hannah McAleese
+date: 2024-09-01
+type: article
+journal: Physical Review Research
+volume: "6"
+issue: "3"
+pages: "033317"
+doi: 10.1103/PhysRevResearch.6.033317
+arxiv: "2404.07107"
+url: http://dx.doi.org/10.1103/PhysRevResearch.6.033317
+research:
+  - qinfo
+abstract: >-
+  The recently proposed zero-added-loss multiplexing (ZALM) source of entangled photons
+  enables higher efficiency in entanglement distribution than spontaneous parametric
+  down-conversion sources and can be carried out using both space-to-ground and
+  ground-to-ground links. We demonstrate the flexibility of ZALM architectures to be
+  adapted to alternative entanglement distribution protocols. Focusing on the
+  counter-intuitive result that entanglement can be generated between distant parties
+  without using any entanglement as a resource, we analyze two protocols for entanglement
+  distribution to memories via separable states. Modelling them in a ZALM setup, we
+  consider the effects of noise both in the communication channels and in the memories. We
+  thereby identify the optimal protocol to use, with respect to the highest entanglement
+  generated, given the noise conditions of the network.
+bibtex: |-
+  @article{campbell2024entanglementdistributionthroughseparable,
+    title = {Entanglement distribution through separable states via a zero-added-loss photon multiplexing inspired protocol},
+    volume = {6},
+    ISSN = {2643-1564},
+    url = {http://dx.doi.org/10.1103/PhysRevResearch.6.033317},
+    DOI = {10.1103/PhysRevResearch.6.033317},
+    number = {3},
+    journal = {Physical Review Research},
+    publisher = {American Physical Society (APS)},
+    author = {Campbell, Conall J. and Hawkins, Adam G. and Zicari, Giorgio and Paternostro, Mauro and McAleese, Hannah},
+    year = {2024},
+    month = {Sept},
+    pages = {033317},
+    eprint = {2404.07107},
+    archivePrefix = {arXiv},
+    primaryClass = {quant-ph}
+  }
+legacy_urls:
+  - /publications/campbell-2024-entanglement/
+  - /publication/campbell-2024-entanglement/

@@ -1,0 +1,53 @@
+title: Quantum Extreme Learning of molecular potential energy surfaces and force fields
+authors:
+  - Gabriele Lo Monaco
+  - Marco Bertini
+  - Salvatore Lorenzo
+  - G. Massimo Palma
+date: 2024-07-01
+type: article
+journal: "Machine Learning: Science and Technology"
+volume: "5"
+issue: "3"
+pages: "035014"
+doi: 10.1088/2632-2153/ad6120
+arxiv: "2406.14607"
+url: http://iopscience.iop.org/article/10.1088/2632-2153/ad6120
+research:
+  - qml
+abstract: >-
+  Quantum machine learning algorithms are expected to play a pivotal role in quantum
+  chemistry simulations in the immediate future. One of such key applications is the
+  training of a quantum neural network to learn the potential energy surface and force
+  field of molecular systems. We address this task by using the quantum extreme learning
+  machine paradigm. This particular supervised learning routine allows for a resource
+  efficient training, consisting of a simple linear regression performed on a classical
+  computer. We have tested a setup that can be used to study molecules of any dimension
+  and optimized for immediate use on NISQ devices with a limited number of native gates.
+  We have applied this setup to three case studies: lithium hydride, water, and formamide,
+  carrying out both noiseless simulations and actual implementation on IBM quantum
+  hardware. Compared to other supervised learning routines, the proposed setup requires
+  minimal quantum resources, making it feasible for direct implementation on quantum
+  platforms, while still achieving a high level of predictive accuracy compared to
+  simulations. Our encouraging results pave the way towards the future application to more
+  complex molecules, being the proposed setup scalable.
+bibtex: |-
+  @article{10.1088/2632-2153/ad6120,
+    author = {Lo Monaco, Gabriele and Bertini, Marco and Lorenzo, Salvatore and Palma, G. Massimo},
+    title = {Quantum extreme learning of molecular potential energy surfaces and force fields},
+    volume = {5},
+    ISSN = {2632-2153},
+    url = {http://dx.doi.org/10.1088/2632-2153/ad6120},
+    DOI = {10.1088/2632-2153/ad6120},
+    number = {3},
+    journal = {Machine Learning: Science and Technology},
+    publisher = {IOP Publishing},
+    year = {2024},
+    month = {July},
+    pages = {035014},
+    eprint = {2406.14607},
+    archivePrefix = {arXiv},
+    primaryClass = {quant-ph}
+  }
+legacy_urls:
+  - /publication/10-1088-2632-2153-ad-6120/

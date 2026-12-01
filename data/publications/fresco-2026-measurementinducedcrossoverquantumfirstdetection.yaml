@@ -1,0 +1,37 @@
+title: Measurement-induced crossover in quantum first-detection times
+authors:
+  - Giovanni Di Fresco
+  - Aldo Coraggio
+  - Alessandro Silva
+  - Andrea Gambassi
+date: 2026-11-01
+type: article
+journal: Phys. Rev. A
+doi: 10.1103/v98f-nfrm
+arxiv: "2601.12102"
+url: https://doi.org/10.1103/v98f-nfrm
+abstract: >-
+  The quantum first-detection problem concerns the statistics of the time at which a
+  system, subject to repeated measurements, is observed in a prescribed target state for
+  the first time. Unlike its classical counterpart, the measurement back action intrinsic
+  to quantum mechanics may profoundly alter the system dynamics. Here we show that it
+  induces a distinct change in the statistics of the first-detection time. For a quantum
+  particle in one spatial dimension subject to stroboscopic measurements, we observe an
+  algebraic decay of the probability of the first-detection time if the particle is free,
+  an exponential decay in the presence of a confining potential, and a time-dependent
+  crossover between these behaviors if the particle is partially confined. This crossover
+  reflects the purely quantum nature of the detection process, which fundamentally
+  distinguishes it from the first-passage problem in classical systems.
+bibtex: |-
+  @article{fresco2026measurementinducedcrossoverquantumfirstdetection,
+    title = {Measurement-induced crossover in quantum first-detection times},
+    author = {Fresco, Giovanni Di and Coraggio, Aldo and Silva, Alessandro and Gambassi, Andrea},
+    journal = {Phys. Rev. A},
+    year = {2026},
+    month = {Nov},
+    publisher = {American Physical Society (APS)},
+    doi = {10.1103/v98f-nfrm},
+    url = {https://doi.org/10.1103/v98f-nfrm},
+    eprint = {2601.12102},
+    archivePrefix = {arXiv},
+  }

@@ -17,7 +17,7 @@ TARGET_CHANNEL_ID = 1351613136830074930
 LAST_MESSAGES = 20
 
 # Only messages posted by this bot are saved
-ARXIV_BOT_NAME = "arxiv-bot"
+ARXIV_BOT_NAME = "arXiv bot"
 
 # File where arxiv-bot messages are saved (one JSON object per line), next to this script
 MESSAGES_FILE = Path(__file__).with_name("newpapers_messages.jsonl")

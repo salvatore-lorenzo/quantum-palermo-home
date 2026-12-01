@@ -1,0 +1,50 @@
+title: >-
+  Optimization of static potentials for large delocalization and non-Gaussian quantum
+  dynamics of levitated nanoparticles under decoherence
+authors:
+  - Silvia Casulleras
+  - Piotr T. Grochowski
+  - Oriol Romero-Isart
+date: 2024-09-01
+type: article
+journal: Physical Review A
+volume: "110"
+issue: "3"
+pages: "033511"
+doi: 10.1103/physreva.110.033511
+arxiv: "2406.19932"
+url: http://dx.doi.org/10.1103/physreva.110.033511
+research:
+  - found
+abstract: >-
+  Levitated nanoparticles provide a controllable and isolated platform for probing
+  fundamental quantum phenomena at the macroscopic scale. In this work, we introduce an
+  optimization method to determine optimal static potentials for the generation of largely
+  delocalized and non-Gaussian quantum states of levitated nanoparticles. Our optimization
+  strategy accounts for position-dependent noise sources originating from the fluctuations
+  of the potential. We provide key figures of merit that allow for fast computation and
+  capture relevant features of the dynamics, mitigating the computational demands
+  associated with the multiscale simulation of this system. Specifically, we introduce
+  coherence length and coherent cubicity as signatures of large delocalization and quantum
+  non-Gaussian states, respectively. We apply the optimization approach to a family of
+  quartic potentials and show that the optimal configuration depends on the strength and
+  nature of the noise in the system. Additionally, we benchmark our results with the full
+  quantum dynamics simulations of the system for the optimal potentials.
+bibtex: |-
+  @article{casulleras2024optimizationstaticpotentialslarge,
+    title = {Optimization of static potentials for large delocalization and non-Gaussian quantum dynamics of levitated nanoparticles under decoherence},
+    volume = {110},
+    ISSN = {2469-9934},
+    url = {http://dx.doi.org/10.1103/physreva.110.033511},
+    DOI = {10.1103/physreva.110.033511},
+    number = {3},
+    journal = {Physical Review A},
+    publisher = {American Physical Society (APS)},
+    author = {Casulleras, Silvia and Grochowski, Piotr T. and Romero-Isart, Oriol},
+    year = {2024},
+    month = {Sept},
+    pages = {033511},
+    eprint = {2406.19932},
+    archivePrefix = {arXiv},
+    primaryClass = {quant-ph}
+  }

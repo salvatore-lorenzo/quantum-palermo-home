@@ -1,0 +1,50 @@
+title: >-
+  Band nonlinearity-enabled manipulation of Dirac nodes, Weyl cones, and valleytronics
+  with intense linearly polarized light
+authors:
+  - Ofer Neufeld
+  - Hannes Hübener
+  - Gregor Jotzu
+  - Umberto De Giovannini
+  - Angel Rubio
+date: 2023-12-01
+type: article
+journal: The Journal of Physical Chemistry Letters
+volume: "14"
+issue: "50"
+pages: 11298-11304
+doi: 10.1021/acs.jpclett.3c02936
+arxiv: "2304.05186"
+url: https://arxiv.org/abs/2304.05186
+abstract: >-
+  We study low-frequency linearly-polarized laser-dressing in materials with valley
+  (graphene and hexagonal-Boron-Nitride), and topological (Dirac- and Weyl-semimetals),
+  properties. In Dirac-like linearly-dispersing bands, the laser substantially moves the
+  Dirac nodes away from their original position, and the movement direction can be fully
+  controlled by rotating the laser polarization. We prove that this effect originates from
+  band nonlinearities away from the Dirac nodes. We further demonstrate that this physical
+  mechanism is widely applicable, and can move the positions of the valley minima in
+  hexagonal materials to tune valley selectivity, split and move Weyl cones in
+  higher-order Weyl semimetals, and merge Dirac nodes in three-dimensional Dirac
+  semimetals. The model results are validated with ab-initio calculations. Our results
+  directly affect efforts for exploring light-dressed electronic-structure, suggesting
+  that one can benefit from band nonlinearity for tailoring material properties, and
+  highlight the importance of the full band structure in nonlinear optical phenomena in
+  solids.
+bibtex: |-
+  @article{Neufeld2023Band,
+    author            = {Ofer Neufeld and Hannes Hübener and Gregor Jotzu and Umberto De Giovannini and Angel Rubio},
+    title             = {{Band nonlinearity-enabled manipulation of Dirac nodes, Weyl cones, and valleytronics with intense linearly polarized light}},
+    journal           = {The Journal of Physical Chemistry Letters},
+    volume            = {14},
+    number            = {50},
+    pages             = {11298--11304},
+    year              = {2023},
+    month             = {dec},
+    publisher         = {American Chemical Society (ACS)},
+    doi               = {10.1021/acs.jpclett.3c02936},
+    eprint            = {2304.05186},
+    archiveprefix     = {arXiv},
+    primaryclass      = {cond-mat.mtrl-sci},
+    url               = {https://arxiv.org/abs/2304.05186},
+  }

@@ -1,0 +1,80 @@
+title: >-
+  The 2025 Roadmap to Ultrafast Dynamics: Frontiers of Theoretical and Computational
+  Modelling
+authors:
+  - Fabio Caruso
+  - Michael A. Sentef
+  - Claudio Attaccalite
+  - Michael Bonitz
+  - Claudia Draxl
+  - Umberto De Giovannini
+  - Martin Eckstein
+  - Ralph Ernstorfer
+  - Michael Fechner
+  - Myrta Grüning
+  - Hannes Hübener
+  - Jan-Philip Joost
+  - Dominik M. Juraschek
+  - Christoph Karrasch
+  - Dante Marvin Kennes
+  - Simone Latini
+  - I-Te Lu
+  - Ofer Neufeld
+  - Enrico Perfetto
+  - Laurenz Rettig
+  - Ronaldo Rodrigues Pela
+  - Angel Rubio
+  - Joseph F. Rudzinski
+  - Michael Ruggenthaler
+  - Davide Sangalli
+  - Michael Schüler
+  - Samuel Shallcross
+  - Sangeeta Sharma
+  - Gianluca Stefanucci
+  - Philipp Werner
+date: 2026-03-01
+type: article
+journal: "Journal of Physics: Materials"
+volume: "9"
+issue: "1"
+pages: "012501"
+doi: 10.1088/2515-7639/ae1165
+arxiv: "2501.06752"
+url: https://arxiv.org/abs/2501.06752
+research:
+  - mater
+abstract: >-
+  The exploration of ultrafast phenomena is a frontier of condensed matter research, where
+  the interplay of theory, computation, and experiment is unveiling new opportunities for
+  understanding and engineering quantum materials. With the advent of advanced
+  experimental techniques and computational tools, it has become possible to probe and
+  manipulate nonequilibrium processes at unprecedented temporal and spatial resolutions,
+  providing insights into the dynamical behavior of matter under extreme conditions. These
+  capabilities have the potential to revolutionize fields ranging from optoelectronics and
+  quantum information to catalysis and energy storage. This Roadmap captures the
+  collective progress and vision of leading researchers, addressing challenges and
+  opportunities across key areas of ultrafast science. Contributions in this Roadmap span
+  the development of ab initio methods for time-resolved spectroscopy, the dynamics of
+  driven correlated systems, the engineering of materials in optical cavities, and the
+  adoption of FAIR principles for data sharing and analysis. Together, these efforts
+  highlight the interdisciplinary nature of ultrafast research and its reliance on
+  cutting-edge methodologies, including quantum electrodynamical density-functional
+  theory, correlated electronic structure methods, nonequilibrium Green's function
+  approaches, quantum and ab initio simulations.
+bibtex: |-
+  @article{Caruso2026Roadmap,
+    author            = {Fabio Caruso and Michael A. Sentef and Claudio Attaccalite and Michael Bonitz and Claudia Draxl and Umberto De Giovannini and Martin Eckstein and Ralph Ernstorfer and Michael Fechner and Myrta Grüning and Hannes Hübener and Jan-Philip Joost and Dominik M. Juraschek and Christoph Karrasch and Dante Marvin Kennes and Simone Latini and I-Te Lu and Ofer Neufeld and Enrico Perfetto and Laurenz Rettig and Ronaldo Rodrigues Pela and Angel Rubio and Joseph F. Rudzinski and Michael Ruggenthaler and Davide Sangalli and Michael Schüler and Samuel Shallcross and Sangeeta Sharma and Gianluca Stefanucci and Philipp Werner},
+    title             = {{The 2025 Roadmap to Ultrafast Dynamics: Frontiers of Theoretical and Computational Modelling}},
+    journal           = {Journal of Physics: Materials},
+    volume            = {9},
+    number            = {1},
+    pages             = {012501},
+    year              = {2026},
+    month             = {mar},
+    publisher         = {IOP Publishing},
+    doi               = {10.1088/2515-7639/ae1165},
+    eprint            = {2501.06752},
+    archiveprefix     = {arXiv},
+    primaryclass      = {cond-mat.mtrl-sci},
+    url               = {https://arxiv.org/abs/2501.06752},
+  }

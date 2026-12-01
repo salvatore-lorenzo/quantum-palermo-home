@@ -1,0 +1,41 @@
+title: First-principles Floquet analysis from real-time propagation
+authors:
+  - Ruipeng Li
+  - Benshu Fan
+  - Umberto De Giovannini
+  - Hannes Hübener
+  - Angel Rubio
+date: 2026-07-01
+type: preprint
+arxiv: "2607.04269"
+url: https://arxiv.org/abs/2607.04269
+research:
+  - mater
+abstract: >-
+  We present a real-time Floquet analysis method for extracting quasi-energies and Floquet
+  states directly from propagated wavefunctions. By reconstructing the one-period
+  evolution operator from overlaps between time-evolved states, the method avoids the
+  explicit construction of the enlarged Floquet Hamiltonian and adds negligible
+  computational overhead to time-dependent simulations. To resolve the ambiguity inherent
+  in the reduced-zone representation, we introduce an unfolding procedure based on the
+  harmonic decomposition of Floquet states, which recovers their underlying equilibrium
+  band character beyond the reduced Floquet Brillouin zone. The reconstructed
+  wavefunctions further provide access to the symmetry properties of individual
+  light-induced sidebands. We demonstrate the applicability and generality of the method
+  in first-principles time-dependent simulations of real materials, ranging from
+  two-dimensional monolayers to a three-dimensional bulk semiconductor, and including
+  finite pulses without strict time periodicity. This framework directly connects
+  real-time simulations with Floquet observables, enabling practical analysis of
+  light-driven electronic structure in materials.
+bibtex: |-
+  @misc{Li2026First,
+    author            = {Ruipeng Li and Benshu Fan and Umberto De Giovannini and Hannes Hübener and Angel Rubio},
+    title             = {{First-principles Floquet analysis from real-time propagation}},
+    year              = {2026},
+    month             = {jul},
+    eprint            = {2607.04269},
+    archiveprefix     = {arXiv},
+    primaryclass      = {cond-mat.mtrl-sci},
+    url               = {https://arxiv.org/abs/2607.04269},
+    howpublished      = {arXiv:2607.04269 [cond-mat.mtrl-sci]}
+  }

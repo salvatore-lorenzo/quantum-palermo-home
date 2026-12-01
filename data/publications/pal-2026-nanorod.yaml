@@ -1,0 +1,49 @@
+title: Nanorod Pair Complexes Manipulated via Magnetic Casimir Forces
+authors:
+  - S Pal
+  - L. M. Woods
+  - C. Persson
+  - I. Brevik
+  - U. De Giovannini
+  - M. Boström
+date: 2026-01-01
+type: article
+journal: Nano Letters
+volume: "26"
+issue: "2"
+pages: 910-916
+doi: 10.1021/acs.nanolett.5c05765
+arxiv: "2511.07618"
+url: https://arxiv.org/abs/2511.07618
+abstract: >-
+  Controlling nanoscale interactions to suppress aggregation from short-range attractive
+  forces is a key problem in nanoengineering. Here, we demonstrate a route to modulate
+  Casmir-Lifshitz interactions between anisotropic nanoparticles with the magnetic fluids.
+  By semi-classical quantum electrodynamics, we study ground state dispersion forces for
+  cylindrical dielectric nanorods made of polystyrene (PS), and zinc oxide (ZnO) embedded
+  in toluene-based host media with gold-coated magnetite nanoparticles and also predict
+  magnetic contributions to the non-retarded excited state interaction. The variation in
+  magnetic permeability enables tuning between repulsive and attractive interaction and a
+  thermally unstable and measurable magnetic Casimir traps are predicted between a pair of
+  ZnO-PS nanoparticles whose equilibrium position can be modulated over an order of
+  magnitude with a small variation in the size of the magnetite nanoparticle. This
+  provides an alternative magnetic Casimir-effect pathway to reversibly tune quantum
+  electromagnetic forces at the nanoscale for assembly and enhancement of colloidal
+  stability.
+bibtex: |-
+  @article{Pal2026Nanorod,
+    author            = {S Pal and L. M. Woods and C. Persson and I. Brevik and U. De Giovannini and M. Boström},
+    title             = {{Nanorod Pair Complexes Manipulated via Magnetic Casimir Forces}},
+    journal           = {Nano Letters},
+    volume            = {26},
+    number            = {2},
+    pages             = {910--916},
+    year              = {2026},
+    month             = {jan},
+    publisher         = {American Chemical Society (ACS)},
+    doi               = {10.1021/acs.nanolett.5c05765},
+    eprint            = {2511.07618},
+    archiveprefix     = {arXiv},
+    primaryclass      = {cond-mat.mtrl-sci},
+    url               = {https://arxiv.org/abs/2511.07618},
+  }

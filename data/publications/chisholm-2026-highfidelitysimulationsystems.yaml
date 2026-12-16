@@ -1,0 +1,42 @@
+title: >-
+  High fidelity simulation of systems with memory via trajectory mixing under quantum
+  hardware noise
+authors:
+  - Diana A. Chisholm
+date: 2026-12-01
+type: article
+journal: Phys. Rev. A
+doi: 10.1103/nzy6-mw28
+arxiv: "2607.05519"
+url: https://doi.org/10.1103/nzy6-mw28
+research:
+  - qinfo
+abstract: >-
+  Simulating open quantum systems on digital quantum computers typically relies on the use
+  of auxiliary qubits, introducing noisy multi-qubit gates, that severely limit execution
+  on near-term hardware. In this work, we explore the simulation of non-Markovian dynamics
+  as well as memory channels leveraging the method of trajectory mixing, valid for mixed
+  unitary channels. This allows to obtain higher fidelity for the resulting states,
+  trading entangling gates for a statistical mixture of independent, pure state
+  trajectories. Using a realistic noise model calibrated to modern quantum processors, we
+  show that trajectory mixing yields higher state fidelity and better preservation of
+  quantum correlations compared to auxiliary qubit implementations. We further extend this
+  framework to non-Markovian dynamics driven by stochastic Hamiltonians. This work
+  establishes a practical approach for noise-resilient simulation of open quantum systems
+  with memory.
+bibtex: |-
+  @article{chisholm2026highfidelitysimulationsystems,
+    title = {High fidelity simulation of systems with memory via trajectory mixing under quantum hardware noise},
+    author = {Chisholm, Diana A.},
+    journal = {Phys. Rev. A},
+    year = {2026},
+    month = {Dec},
+    publisher = {American Physical Society (APS)},
+    doi = {10.1103/nzy6-mw28},
+    url = {https://doi.org/10.1103/nzy6-mw28},
+    eprint = {2607.05519},
+    archivePrefix = {arXiv},
+  }
+legacy_urls:
+  - /publications/chisholm-2026-lowdepthsimulationnonmarkovianityquantum/
+  - /publication/chisholm-2026-lowdepthsimulationnonmarkovianityquantum/

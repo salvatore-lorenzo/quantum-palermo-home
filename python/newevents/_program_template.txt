@@ -1,0 +1,22 @@
+# ------------------------------------------------------------------------------------------
+# Programme of the event. Optional: delete this file, or leave only comments, if there is none.
+#
+# A line with a date (YYYY-MM-DD) starts a day. Then one line per slot:
+#     time | speaker | title of the talk        a talk
+#     time | text                               a break: registration, coffee, lunch, ...
+# Indented lines below a talk are its abstract. Lines starting with # are ignored.
+# Speakers who are group members are linked to their page.
+#
+# Example (remove the # at the start of the lines to use it):
+#
+# 2027-03-10
+# 9:00 - 9:30   | Registration
+# 9:30 - 10:20  | Maria Rossi | Title of the talk
+#     The abstract of the talk,
+#     on one or more indented lines.
+# 10:20 - 10:50 | Coffee break
+#
+# 2027-03-11
+# 9:00 - 9:50   | John Smith | Another talk
+# ------------------------------------------------------------------------------------------
+

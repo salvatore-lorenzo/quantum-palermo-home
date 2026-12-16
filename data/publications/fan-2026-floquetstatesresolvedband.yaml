@@ -1,0 +1,42 @@
+title: "Floquet states resolved: band, orbital, and layer character from real-time TDDFT"
+authors:
+  - Benshu Fan
+  - Umberto De Giovannini
+  - Hannes Hübener
+  - Angel Rubio
+date: 2026-12-01
+type: preprint
+arxiv: "2612.20971"
+url: https://arxiv.org/abs/2612.20971
+research:
+  - mater
+abstract: >-
+  Identifying the electronic character of dressed states provides microscopic insight into
+  light-induced band shifts, gaps, and hybridization in Floquet-engineered materials. We
+  present a set of analysis tools, implemented in the real-time time-dependent
+  density-functional theory (TDDFT) code Octopus for both scalar and spinor wavefunctions,
+  that resolve this character from first principles. Floquet harmonics reconstructed from
+  the time-dependent Kohn-Sham states are projected onto the field-free Kohn-Sham bands
+  and onto pseudo-atomic orbitals, yielding complex overlap coefficients and their
+  weights. Summing atomic weights over selected sites resolves layer and sublattice
+  contributions, and integrating the squared harmonic norms over the Brillouin zone gives
+  a Floquet density of states. We apply the approach to monolayer 1H-WS$_2$ with
+  spin-orbit coupling and to Bernal bilayer graphene. In WS$_2$, spin-allowed interband
+  coupling near the optically active valley gives valence-derived sidebands substantial
+  conduction-band character, and vice versa, with corresponding changes in their W
+  $d$-orbital composition. In bilayer graphene driven by left circularly polarized light,
+  the harmonics at the edges of the light-induced gap near K come mainly from non-dimer
+  sites and have opposite layer character. These tools resolve the microscopic makeup of
+  individual Floquet harmonics directly from real-time simulations, linking
+  first-principles dynamics to photoemission and optical probes of Floquet matter.
+bibtex: |-
+  @misc{fan2026floquetstatesresolvedband,
+    title = {Floquet states resolved: band, orbital, and layer character from real-time TDDFT},
+    author = {Benshu Fan and Umberto De Giovannini and Hannes Hübener and Angel Rubio},
+    year = {2026},
+    month = {Dec},
+    eprint = {2612.20971},
+    archivePrefix = {arXiv},
+    primaryClass = {cond-mat.mtrl-sci},
+    url = {https://arxiv.org/abs/2612.20971},
+  }

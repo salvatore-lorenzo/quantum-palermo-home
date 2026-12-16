@@ -1,0 +1,26 @@
+name: Gloria Corradino
+sort: Corradino
+role: PhD Student
+group: phd
+status: current
+email: g.corradino1@studenti.unipi.it
+links:
+  linkedin: https://www.linkedin.com/in/gloria-corradino-58637b1a9/
+organizations:
+  - name: University of Palermo
+    url: https://www.unipa.it
+interests:
+  - Quantum computing
+  - Quantum machine learning
+  - Open quantum systems
+education:
+  - degree: Master's Degree in Physics
+    institution: University of Pisa
+    year: 2026
+  - degree: Bachelor's Degree in Physical Sciences
+    institution: University of Palermo
+    year: 2024
+bio: |-
+  I am a PhD student at the University of Palermo. I earned my Bachelor’s degree in Physical Sciences from the University of Palermo in 2024, before moving to the University of Pisa, where I completed my Master’s degree in Physics in 2026. For my Master’s thesis, titled "Observing the Dynamics of a Quantum Measurement Process with a Quantum Annealer", I worked under the supervision of Prof. Michele Campisi and spent part of my research period back in Palermo under the supervision of Prof. Mauro Paternostro.
+
+  My research interests lie at the intersection of quantum computing, open quantum systems, and machine learning. Currently, my doctoral project, carried out in collaboration with Fondazione Ri.MED, focuses on applying quantum machine learning techniques to the analysis of biophysical time series.

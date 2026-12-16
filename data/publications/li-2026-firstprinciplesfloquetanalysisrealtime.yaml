@@ -5,10 +5,15 @@ authors:
   - Umberto De Giovannini
   - Hannes Hübener
   - Angel Rubio
-date: 2026-07-01
-type: preprint
+date: 2026-12-01
+type: article
+journal: npj Comput Mater
+volume: "12"
+issue: "1"
+pages: "447"
+doi: 10.1038/s41524-026-02412-3
 arxiv: "2607.04269"
-url: https://arxiv.org/abs/2607.04269
+url: https://doi.org/10.1038/s41524-026-02412-3
 research:
   - mater
 abstract: >-
@@ -28,14 +33,20 @@ abstract: >-
   real-time simulations with Floquet observables, enabling practical analysis of
   light-driven electronic structure in materials.
 bibtex: |-
-  @misc{Li2026First,
-    author            = {Ruipeng Li and Benshu Fan and Umberto De Giovannini and Hannes Hübener and Angel Rubio},
-    title             = {{First-principles Floquet analysis from real-time propagation}},
-    year              = {2026},
-    month             = {jul},
-    eprint            = {2607.04269},
-    archiveprefix     = {arXiv},
-    primaryclass      = {cond-mat.mtrl-sci},
-    url               = {https://arxiv.org/abs/2607.04269},
-    howpublished      = {arXiv:2607.04269 [cond-mat.mtrl-sci]}
+  @article{li2026firstprinciplesfloquetanalysisrealtime,
+    title = {First-principles Floquet analysis from real-time propagation},
+    author = {Li, Ruipeng and Fan, Benshu and De Giovannini, Umberto and Hübener, Hannes and Rubio, Angel},
+    journal = {npj Comput Mater},
+    volume = {12},
+    number = {1},
+    pages = {447},
+    year = {2026},
+    month = {Dec},
+    publisher = {Springer Science and Business Media LLC},
+    doi = {10.1038/s41524-026-02412-3},
+    url = {https://doi.org/10.1038/s41524-026-02412-3},
+    eprint = {2607.04269},
+    archivePrefix = {arXiv},
   }
+legacy_urls:
+  - /publications/li-2026-first/

@@ -1,0 +1,47 @@
+# ------------------------------------------------------------------------------------------
+# New event for the website of the Quantum Theory Group: conference, workshop, school,
+# course or seminar.
+#
+# Lines starting with # are comments and are ignored. Leave a field empty if it doesn't apply.
+# Lists have one item per line, starting with "- ".
+# Write "description:" last: everything below it, up to the end of the file, is the description.
+#
+# Images (banner, partner logos) are files in the same folder as this form, file paths, or web
+# addresses (https://...). The programme, if any, goes in program.txt in the same folder.
+#
+# For the site maintainer: run  python3 python/newevents.py --new "QTW2027"  (or, for a seminar,
+# python3 python/newevents.py --seminar "Speaker Name") to get a folder python/newevents/<id>/
+# with this form as event.txt; put the images in that folder, then run
+#     python3 python/newevents.py
+# ------------------------------------------------------------------------------------------
+
+kind:                   # conference, workshop, school, course, seminar or other
+title:                  # for a seminar, if empty: Seminar by <speaker>
+short:                  # acronym shown above the title on the cards, e.g. QTW2027
+start:                  # first day, YYYY-MM-DD
+end:                    # last day, for events of more than one day
+time:                   # start time, e.g. 15:00 (required for seminars)
+venue:                  # e.g. Department of Physics and Chemistry, University of Palermo
+city:                   # e.g. Palermo, Italy
+speaker:                # for seminars: the speaker (group members are linked to their page)
+series:                 # e.g. International School on Nonequilibrium Phenomena
+series_directors:       # e.g. A. Lanzara, G. M. Palma, B. Spagnolo
+website:                # "Event website" button
+registration:           # "Register" button, shown until the event is over
+
+# Banner of the cards and of the event page, shown on a dark blue background (a logo on a dark or
+# transparent background looks best). If empty, a file named banner.* in this folder is used.
+banner:
+
+# Directors or organizers, e.g. S. Lorenzo
+directors:
+-
+
+# Partner logos, shown below the description. A logo already used by another event can be given
+# by its file name alone, e.g. unipa.png
+logos:
+-
+
+# Description of the event (or abstract of the seminar), in Markdown: leave an empty line
+# between paragraphs.
+description:

@@ -1,0 +1,63 @@
+# ------------------------------------------------------------------------------------------
+# New member of the Quantum Theory Group: fill in this form for the website.
+#
+# Lines starting with # are comments and are ignored. Leave a field empty if it doesn't apply.
+# Lists have one item per line, starting with "- ".
+# Write "bio:" last: everything below it, up to the end of the file, is the biography.
+#
+# For the site maintainer: save the form as python/newpeople/<name-surname>.txt, put the photo
+# next to it with the same name (<name-surname>.jpg, .jpeg, .png, .webp or .heic), then run
+#     python3 python/newpeople.py
+# ------------------------------------------------------------------------------------------
+
+name: Gloria Corradino                  # as it should appear on the site, e.g. Maria Rossi
+surname:              # optional: only if it is not the last word of the name, e.g. Lo Monaco
+role: PhD Student                  # e.g. Full Professor, Postdoctoral Researcher, PhD Student, Visiting PhD Student
+group: phd                 # one of: faculty, postdoc, phd, student
+status: current         # current, or alumni for a former member
+email: g.corradino1@studenti.unipi.it
+
+# Photo: optional if the photo file sits next to this form with the same name.
+# Otherwise a file path or a web address (https://...).
+photo:
+
+# Links: full web addresses, or just the identifier (ORCID 0000-0002-1825-0097, arXiv rossi_m_1,
+# Scholar user id, GitHub/LinkedIn user name, Web of Science researcher id)
+website:
+orcid:
+scholar:
+arxiv:
+wos:
+github:
+linkedin: https://www.linkedin.com/in/gloria-corradino-58637b1a9/
+twitter:
+
+# Affiliations: name | web address (optional)
+organizations:
+- University of Palermo | https://www.unipa.it
+
+# Research interests
+interests: 
+-Quantum computing
+-Quantum machine learning 
+-Open quantum systems
+
+
+# Degrees: degree | institution | year | web address of the institution (optional)
+#   - MSc in Physics | University of Palermo | 2025
+education:
+-Master's Degree in Physics | University of Pisa | 2026
+-Bachelor's Degree in Physical Sciences | University of Palermo | 2024
+
+# Other spellings of your name on papers, e.g. M. Rossi
+aliases:
+-
+
+# Ids or acronyms of the group projects you work on (see data/projects/), e.g. qucom
+projects:
+-
+
+# Biography, in Markdown: leave an empty line between paragraphs.
+bio: I am a PhD student at the University of Palermo. I earned my Bachelor’s degree in Physical Sciences from the University of Palermo in 2024, before moving to the University of Pisa, where I completed my Master’s degree in Physics in 2026. For my Master’s thesis, titled "Observing the Dynamics of a Quantum Measurement Process with a Quantum Annealer", I worked under the supervision of Prof. Michele Campisi and spent part of my research period back in Palermo under the supervision of Prof. Mauro Paternostro. 
+
+My research interests lie at the intersection of quantum computing, open quantum systems, and machine learning. Currently, my doctoral project, carried out in collaboration with Fondazione Ri.MED, focuses on applying quantum machine learning techniques to the analysis of biophysical time series.

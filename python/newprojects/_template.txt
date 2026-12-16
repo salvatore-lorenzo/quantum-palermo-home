@@ -1,0 +1,47 @@
+# ------------------------------------------------------------------------------------------
+# New research project for the website of the Quantum Theory Group.
+#
+# Lines starting with # are comments and are ignored. Leave a field empty if it doesn't apply.
+# Lists have one item per line, starting with "- ".
+# Write "body:" last: everything below it, up to the end of the file, is the description.
+#
+# Images (logo, figures, funding logos) are files in the same folder as this form, file paths,
+# or web addresses (https://...).
+#
+# For the site maintainer: run  python3 python/newprojects.py --new "ACRONYM"  to get a folder
+# python/newprojects/<acronym>/ with this form as project.txt; put the images in that folder,
+# then run  python3 python/newprojects.py
+# ------------------------------------------------------------------------------------------
+
+acronym:                # e.g. QuCom; leave empty if the project has none
+title:                  # the full title; if empty, the acronym is used
+programme:              # shown above the title, e.g. Horizon Europe — European Commission
+date:                   # start date, YYYY-MM-DD (or YYYY-MM): projects are listed newest first
+status: active          # active, or ended
+website:                # the project's own website, if any
+
+# Logo, shown on the card and at the top of the project page. If empty, a file named logo.*
+# in this folder is used.
+logo:
+
+# Members of the group in the project: their name (e.g. Salvatore Lorenzo) or their id in data/people/
+team:
+-
+
+# Research lines: thermo, qinfo, metro, wqed, mater, qml, found (ids or names, e.g. Thermodynamics)
+research:
+-
+
+# Figures, shown below the description: image | caption (optional)
+#   - setup.png | Sketch of the experimental setup
+figures:
+-
+
+# Logos of the funders, at the bottom of the page. A logo already used by another project can be
+# given by its file name alone, e.g. finanziato_next.png (NextGenerationEU), logo-ce-nero.png
+# (European Commission), marie-curie-actions-black.jpg (MSCA).
+funding_logos:
+-
+
+# Description of the project, in Markdown: leave an empty line between paragraphs.
+body:

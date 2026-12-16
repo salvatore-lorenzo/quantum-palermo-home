@@ -1,0 +1,57 @@
+# ------------------------------------------------------------------------------------------
+# New member of the Quantum Theory Group: fill in this form for the website.
+#
+# Lines starting with # are comments and are ignored. Leave a field empty if it doesn't apply.
+# Lists have one item per line, starting with "- ".
+# Write "bio:" last: everything below it, up to the end of the file, is the biography.
+#
+# For the site maintainer: save the form as python/newpeople/<name-surname>.txt, put the photo
+# next to it with the same name (<name-surname>.jpg, .jpeg, .png, .webp or .heic), then run
+#     python3 python/newpeople.py
+# ------------------------------------------------------------------------------------------
+
+name:                   # as it should appear on the site, e.g. Maria Rossi
+surname:                # optional: only if it is not the last word of the name, e.g. Lo Monaco
+role:                   # e.g. Full Professor, Postdoctoral Researcher, PhD Student, Visiting PhD Student
+group:                  # one of: faculty, postdoc, phd, student
+status: current         # current, or alumni for a former member
+email:
+
+# Photo: optional if the photo file sits next to this form with the same name.
+# Otherwise a file path or a web address (https://...).
+photo:
+
+# Links: full web addresses, or just the identifier (ORCID 0000-0002-1825-0097, arXiv rossi_m_1,
+# Scholar user id, GitHub/LinkedIn user name, Web of Science researcher id)
+website:
+orcid:
+scholar:
+arxiv:
+wos:
+github:
+linkedin:
+twitter:
+
+# Affiliations: name | web address (optional)
+organizations:
+- University of Palermo | https://www.unipa.it
+
+# Research interests
+interests:
+-
+
+# Degrees: degree | institution | year | web address of the institution (optional)
+#   - MSc in Physics | University of Palermo | 2025
+education:
+-
+
+# Other spellings of your name on papers, e.g. M. Rossi
+aliases:
+-
+
+# Ids or acronyms of the group projects you work on (see data/projects/), e.g. qucom
+projects:
+-
+
+# Biography, in Markdown: leave an empty line between paragraphs.
+bio:

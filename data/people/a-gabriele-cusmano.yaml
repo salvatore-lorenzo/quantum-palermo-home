@@ -1,0 +1,27 @@
+name: A. Gabriele Cusmano
+sort: Cusmano
+role: PhD Student
+group: phd
+status: current
+email: angelogabriele.cusmano@you.unipa.it
+links:
+  github: https://github.com/Gabe2435
+organizations:
+  - name: University of Palermo
+    url: https://www.unipa.it
+interests:
+  - Quantum information theory
+  - Quantum machine learning
+  - Artificial Intelligence
+education:
+  - degree: Master’s Degree in Physics
+    institution: University of Palermo
+    year: 2026
+  - degree: Bachelor’s Degree in Physics
+    institution: University of Palermo
+    year: 2024
+bio: |-
+  I am a PhD student in Quantum Artificial Intelligence at the University of Palermo, where I also obtained my Master’s degree in Physics in 2026.
+
+  In my Master’s thesis, I explored the integration of artificial intelligence and network science to study social systems under the supervision of Prof. Salvatore Miccichè.
+  My research interests include quantum machine learning, quantum information theory and complex systems. My doctoral project, funded by INAF, currently focuses on the application of quantum machine learning techniques to the analysis of astrophysical data.

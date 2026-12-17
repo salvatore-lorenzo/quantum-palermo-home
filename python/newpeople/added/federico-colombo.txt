@@ -1,0 +1,64 @@
+# ------------------------------------------------------------------------------------------
+# New member of the Quantum Theory Group: fill in this form for the website.
+#
+# Lines starting with # are comments and are ignored. Leave a field empty if it doesn't apply.
+# Lists have one item per line, starting with "- ".
+# Write "bio:" last: everything below it, up to the end of the file, is the biography.
+#
+# For the site maintainer: save the form as python/newpeople/<name-surname>.txt, put the photo
+# next to it with the same name (<name-surname>.jpg, .jpeg, .png, .webp or .heic), then run
+#     python3 python/newpeople.py
+# ------------------------------------------------------------------------------------------
+
+name: Federico                  # as it should appear on the site, e.g. Maria Rossi
+surname: Colombo               # optional: only if it is not the last word of the name, e.g. Lo Monaco
+role: PhD Student                  # e.g. Full Professor, Postdoctoral Researcher, PhD Student, Visiting PhD Student
+group: phd                 # one of: faculty, postdoc, phd, student
+status: current         # current, or alumni for a former member
+email: federico.coulomb@gmail.com
+
+# Photo: optional if the photo file sits next to this form with the same name.
+# Otherwise a file path or a web address (https://...).
+photo:
+
+# Links: full web addresses, or just the identifier (ORCID 0000-0002-1825-0097, arXiv rossi_m_1,
+# Scholar user id, GitHub/LinkedIn user name, Web of Science researcher id)
+website:
+orcid:
+scholar:
+arxiv:
+wos:
+github:
+linkedin:
+twitter:
+
+# Affiliations: name | web address (optional)
+organizations:
+- University of Palermo | https://www.unipa.it
+- University of Milan | https://www.unimi.it
+
+# Research interests
+interests:
+- Quantum Optics
+- Continuous variables
+- Quantum machine learning
+- Quantum Computation
+
+# Degrees: degree | institution | year | web address of the institution (optional)
+#   - MSc in Physics | University of Palermo | 2025
+education:
+- MSc in Physics | University of Milan | 2026
+- BSc in Physics | University of Milan | 2023
+
+# Other spellings of your name on papers, e.g. M. Rossi
+aliases:
+-
+
+# Ids or acronyms of the group projects you work on (see data/projects/), e.g. qucom
+projects:
+-
+
+# Biography, in Markdown: leave an empty line between paragraphs.
+bio: I obtained my Master's degree in Physics at University of Milan with the thesis "Multimode Optical Quantum States Manipulation and Characterization through Loop-Based Interferometry" under the supervision of Prof. Stefano Olivares and Prof. Alessandro Ferraro. The goal of my work was to develop a mathematical and physical model that can describe the evolution of Gaussian states in a photonic loop-based architecture used for quantum computing.
+
+I like all things quantum related, but I prefer continuous variables quantum optics and its application to quantum computing and quantum machine learning, which are the main focus of my PhD project.

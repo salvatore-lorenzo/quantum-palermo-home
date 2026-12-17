@@ -1,0 +1,27 @@
+name: Federico
+sort: Colombo
+role: PhD Student
+group: phd
+status: current
+email: federico.coulomb@gmail.com
+organizations:
+  - name: University of Palermo
+    url: https://www.unipa.it
+  - name: University of Milan
+    url: https://www.unimi.it
+interests:
+  - Quantum Optics
+  - Continuous variables
+  - Quantum machine learning
+  - Quantum Computation
+education:
+  - degree: MSc in Physics
+    institution: University of Milan
+    year: 2026
+  - degree: BSc in Physics
+    institution: University of Milan
+    year: 2023
+bio: |-
+  I obtained my Master's degree in Physics at University of Milan with the thesis "Multimode Optical Quantum States Manipulation and Characterization through Loop-Based Interferometry" under the supervision of Prof. Stefano Olivares and Prof. Alessandro Ferraro. The goal of my work was to develop a mathematical and physical model that can describe the evolution of Gaussian states in a photonic loop-based architecture used for quantum computing.
+
+  I like all things quantum related, but I prefer continuous variables quantum optics and its application to quantum computing and quantum machine learning, which are the main focus of my PhD project.

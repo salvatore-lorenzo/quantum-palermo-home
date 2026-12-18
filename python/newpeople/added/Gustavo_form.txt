@@ -1,0 +1,64 @@
+# ------------------------------------------------------------------------------------------
+# New member of the Quantum Theory Group: fill in this form for the website.
+#
+# Lines starting with # are comments and are ignored. Leave a field empty if it doesn't apply.
+# Lists have one item per line, starting with "- ".
+# Write "bio:" last: everything below it, up to the end of the file, is the biography.
+#
+# For the site maintainer: save the form as python/newpeople/<name-surname>.txt, put the photo
+# next to it with the same name (<name-surname>.jpg, .jpeg, .png, .webp or .heic), then run
+#     python3 python/newpeople.py
+# ------------------------------------------------------------------------------------------
+
+name:                   Gustavo Forão
+surname:                
+role:                   Visiting PhD Student
+group:                  phd
+status: 		current         
+email:			gforao@usp.br
+
+# Photo: optional if the photo file sits next to this form with the same name.
+# Otherwise a file path or a web address (https://...).
+photo:
+
+
+website:
+orcid: 0000-0002-9668-7956
+scholar:https://scholar.google.com/citations?user=tIV1t4EAAAAJ&hl=en&oi=ao
+arxiv:
+wos:
+github:
+linkedin:
+twitter:
+
+# Affiliations: name | web address (optional)
+
+organizations:
+- Universidade de São Paulo | https://www5.usp.br/
+- University of Palermo | https://www.unipa.it
+
+# Research interests
+
+interests:
+- Nonequilibrium physics
+- Stochastic Thermodynamics
+- Quantum Thermodynamics	
+
+# Degrees: BSc | Universidade de São Paulo | 2022
+
+education:
+-
+
+# Other spellings of your name on papers, e.g. M. Rossi
+aliases:
+-
+
+# Ids or acronyms of the group projects you work on (see data/projects/), e.g. qucom
+projects:
+-
+
+# Biography, in Markdown: leave an empty line between paragraphs.
+
+bio: I hold a Bachelor's degree in Physics from the University of São Paulo (USP), Brazil, and am currently pursuing a Ph.D. in Physics, specializing in Statistical Mechanics of Nonequilibrium Systems. My research focuses on the theoretical investigation of microscopic and mesoscopic systems, particularly within the frameworks of stochastic and quantum thermodynamics. My research interests include nonequilibrium phase transitions, stochastic heat engines based on single particles and interacting many-body systems, optimal control strategies, and thermodynamic optimization. I am particularly interested in understanding how collective phenomena, dynamical constraints, and fluctuations shape the performance and fundamental limits of nonequilibrium systems. More broadly, my work explores the theoretical foundations of nonequilibrium thermodynamics, seeking to develop general principles and frameworks for characterizing, controlling, and optimizing small-scale systems.
+
+
